@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservation Request</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        form {
+            border: 2px solid blue;
+            padding: 35px;
+            width: 500px;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+            color: blue;
+        }
+        label {
+            display: inline-block;
+            width: 100px;
+        }
+        .error {
+            color: red;
+            margin-left: 10px;
+            font-size: 0.9em;
+        }
+        input[type="text"], input[type="email"], input[type="tel"] {
+            width: 200px;
+        }
+        .buttons {
+            text-align: center;
+        }
+        .buttons input {
+            margin: 5px;
+            padding: 5px 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Reservation Request</h2>
+
+    <form>
+        
+        <fieldset>
+            <legend>General Information</legend>
+            
+            <p>
+                <label for="arrival">Arrival date:</label>
+                <input type="text" id="arrival" name="arrival">
+                <span class="error">Arrival date is invalid.</span>
+            </p>
+            
+            <p>
+                <label for="nights">Nights:</label>
+                <input type="text" id="nights" name="nights">
+                <span class="error">Nights must be a number.</span>
+            </p>
+            
+            <p>
+                <label for="adults">Adults:</label>
+                <select id="adults" name="adults">
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                </select>
+            </p>
+            
+            <p>
+                <label for="children">Children:</label>
+                <select id="children" name="children">
+                    <option>0</option>
+                    <option>1</option>
+                    <option>2</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <!-- Preferences -->
+        <fieldset>
+            <legend>Preferences</legend>
+            
+            <p>
+                Room type:
+                <input type="radio" name="room" value="standard"> Standard
+                <input type="radio" name="room" value="business"> Business
+                <input type="radio" name="room" value="suite"> Suite
+            </p>
+            
+            <p>
+                Bed type:
+                <input type="radio" name="bed" value="king"> King
+                <input type="radio" name="bed" value="double"> Double Double
+            </p>
+            
+            <p>
+                <input type="checkbox" name="smoking"> Smoking
+            </p>
+        </fieldset>
+
+        <!-- Contact Information -->
+        <fieldset>
+            <legend>Contact Information</legend>
+            
+            <p>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <span class="error">Name is required.</span>
+            </p>
+            
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <span class="error">Email address is invalid.</span>
+            </p>
+            
+            <p>
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone">
+                <span class="error">Phone number is invalid.</span>
+            </p>
+        </fieldset>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <input type="submit" value="Submit Reservation">
+            <input type="reset" value="Clear">
+        </div>
+    </form>
+
+</body>
+</html>
